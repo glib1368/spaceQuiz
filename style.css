@@ -1,0 +1,89 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url("space.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.answerContainer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px
+}
+.answer-btn{
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 48%;
+    height: 50px;
+    font-size: 20px;
+    background: rgb(170, 169, 169);
+    transition: 0.3 linear;
+}
+.answer-btn:hover{
+    box-shadow: 0 0 0 2px rgb(170, 169, 169), 0 0 0 4px #3c82f8;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    color: rgb(170, 169, 169);
+}
+#question-text{
+    color: rgb(170, 169, 169);
+}
+#start-btn{
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: green;
+    color: rgb(170, 169, 169);
+    height: 50px;
+    width: 200px;
+    font-size: 25px;
+    transition: 0.3s;
+}
+#start-btn:hover{
+    background-color: #064f06;
+    transform: scale(1.15);
+    border: 2px solid rgb(170, 169, 169);
+}
+#restart-btn{
+    background: orange;
+    color: rgb(170, 169, 169);
+    border-radius: 6px;
+    cursor: pointer;
+    height: 75px;
+    width: 225px;
+    transition: 0.3s
+}
+#restart-btn:hover{
+    background-color: #FF7E00;
+    transform: scale(1.15);
+    border: 2px solid rgb(170, 169, 169);
+}
+#result-screen{
+    color: rgb(170, 169, 169);
+}
+#restart-btn{
+    font-size: 24px;
+}
+.gameTitel{
+  color: rgb(170, 169, 169);  
+}
+.correct{
+    background-color: rgb(0, 90, 0);
+}
+.wrong{
+    background-color: rgb(190, 0, 0);
+    color: rgb(170, 169, 169);
+}
+.hide{
+    display: none;
+}
